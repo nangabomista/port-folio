@@ -1,36 +1,48 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Mista Nangabo | Systems Engineer & Business Systems Analyst</title>
+<title>Mista Nangabo | System Developer & Business Systems Analyst</title>
 
-<meta name="description" content="Mista Nangabo is a Systems Engineer and Business Systems Analyst specialising in enterprise systems, ERP development, business process automation, integrations and data solutions.">
-
+<meta name="description" content="Mista Nangabo is a System Developer and Business Systems Analyst specialising in enterprise systems, ERP development, business process automation, integrations and data solutions.">
 <meta name="author" content="Mista Nangabo">
-<meta name="theme-color" content="#101b20">
+<meta name="theme-color" content="#080e1c">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #101b20;
-  --surface: #17252b;
-  --surface2: #1c2c32;
-  --text: #edf3f1;
-  --muted: #9badaa;
-  --accent: #67e0bd;
-  --line: #304148;
+  --bg: #080e1c;
+  --bg-soft: #0d1628;
+  --surface: #111e33;
+  --surface-light: #172640;
+  --text: #f2f5fc;
+  --muted: #a0aec4;
+  --line: rgba(160,180,215,.15);
+
+  --blue: #55a8ff;
+  --blue-glow: rgba(85,168,255,.15);
+
+  --violet: #b28aff;
+  --violet-glow: rgba(178,138,255,.15);
+
+  --teal: #55e2c0;
+  --gold: #f4c66a;
+
   --heading: "Space Grotesk", sans-serif;
   --body: "DM Sans", sans-serif;
   --mono: "DM Mono", monospace;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 html {
   scroll-behavior: smooth;
@@ -38,285 +50,441 @@ html {
 }
 
 body {
-  margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse at 12% 5%, rgba(48,105,190,.13), transparent 32%),
+    radial-gradient(ellipse at 90% 25%, rgba(137,83,210,.10), transparent 30%),
+    var(--bg);
   color: var(--text);
   font-family: var(--body);
   line-height: 1.7;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 .wrap {
-  max-width: 1160px;
   width: 90%;
+  max-width: 1180px;
   margin: auto;
 }
+
+/* NAVIGATION */
 
 header {
   position: sticky;
   top: 0;
-  z-index: 10;
-  background: rgba(16,27,32,.95);
+  z-index: 100;
+  background: rgba(8,14,28,.90);
+  backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(14px);
 }
 
 .nav {
   min-height: 76px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 25px;
 }
 
 .logo {
   font-family: var(--heading);
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   font-weight: 700;
   text-decoration: none;
   letter-spacing: -1px;
 }
 
-.logo span { color: var(--accent); }
+.logo span {
+  color: var(--teal);
+}
 
 nav {
   display: flex;
-  gap: 27px;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--muted);
-  font-size: .9rem;
-}
-
-nav a:hover { color: var(--accent); }
-
-.hero {
-  padding: 115px 0 90px;
-  display: grid;
-  grid-template-columns: 1.4fr .8fr;
-  gap: 70px;
+  gap: 25px;
   align-items: center;
 }
 
+nav a {
+  color: var(--muted);
+  font-size: .88rem;
+  text-decoration: none;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: var(--teal);
+}
+
+/* HERO */
+
+.hero {
+  padding: 105px 0 90px;
+}
+
+.hero-top {
+  max-width: 850px;
+  margin-bottom: 45px;
+}
+
 .eyebrow {
-  color: var(--accent);
+  color: var(--teal);
   font-family: var(--mono);
-  font-size: .8rem;
+  font-size: .78rem;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
 h1, h2, h3 {
   font-family: var(--heading);
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
-h1 {
-  font-size: clamp(2.8rem, 6vw, 5.1rem);
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5.3rem);
   letter-spacing: -3px;
-  margin: 22px 0;
-  max-width: 750px;
+  margin: 20px 0;
 }
 
-h1 span { color: var(--accent); }
+.hero h1 .highlight {
+  background: linear-gradient(100deg, var(--blue), var(--violet), var(--teal));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 
 .lead {
-  max-width: 660px;
+  max-width: 750px;
   color: var(--muted);
-  font-size: 1.12rem;
+  font-size: 1.08rem;
 }
 
 .actions {
   display: flex;
-  gap: 13px;
   flex-wrap: wrap;
-  margin-top: 32px;
+  gap: 14px;
+  margin-top: 30px;
 }
 
 .btn {
-  display: inline-block;
-  padding: 12px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 23px;
+  border-radius: 7px;
   border: 1px solid var(--line);
-  border-radius: 5px;
   text-decoration: none;
-  font-weight: 600;
-  transition: .2s;
+  font-size: .9rem;
+  font-weight: 700;
+  transition: .25s;
 }
 
 .btn.primary {
-  background: var(--accent);
-  color: #10211e;
-  border-color: var(--accent);
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #071b1a;
 }
 
-.btn:hover { transform: translateY(-3px); }
+.btn.secondary {
+  background: rgba(255,255,255,.03);
+}
 
-.hero-card {
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+
+/* TWO PROFESSIONAL IDENTITIES */
+
+.identity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 48px;
+}
+
+.identity-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 265px;
+  padding: 32px;
+  border-radius: 14px;
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 30px;
+  transition: .3s;
 }
 
-.hero-card h3 {
-  font-size: 1.3rem;
-  margin-top: 0;
+.identity-card:hover {
+  transform: translateY(-5px);
 }
 
-.hero-card p {
+.identity-card.developer {
+  border: 1px solid rgba(85,168,255,.45);
+  background:
+    linear-gradient(135deg, rgba(45,112,190,.19), transparent 70%),
+    var(--surface);
+}
+
+.identity-card.analyst {
+  border: 1px solid rgba(178,138,255,.45);
+  background:
+    linear-gradient(135deg, rgba(137,83,210,.19), transparent 70%),
+    var(--surface);
+}
+
+.identity-number {
+  font-family: var(--mono);
+  font-size: .75rem;
+  letter-spacing: 2px;
   color: var(--muted);
-  font-size: .95rem;
 }
 
-.hero-card .number {
+.identity-card h2 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  margin: 22px 0 12px;
+}
+
+.developer h2 {
+  color: var(--blue);
+}
+
+.analyst h2 {
+  color: var(--violet);
+}
+
+.identity-card p {
+  color: var(--muted);
+  max-width: 470px;
+  font-size: .94rem;
+}
+
+.identity-icon {
+  position: absolute;
+  right: 25px;
+  bottom: 10px;
+  font-size: 5rem;
+  opacity: .10;
   font-family: var(--heading);
-  color: var(--accent);
-  font-size: 2rem;
   font-weight: 700;
 }
 
-.hero-card .item {
-  border-bottom: 1px solid var(--line);
-  padding: 13px 0;
+/* SNAPSHOT */
+
+.snapshot {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin-top: 28px;
 }
 
-.hero-card .item:last-child { border: 0; }
+.snapshot-item {
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255,255,255,.025);
+}
 
-section {
+.snapshot-item strong {
+  display: block;
+  color: var(--teal);
+  font-family: var(--heading);
+  font-size: 2rem;
+}
+
+.snapshot-item span {
+  color: var(--muted);
+  font-size: .87rem;
+}
+
+/* SECTIONS */
+
+section.content-section {
   padding: 85px 0;
   border-top: 1px solid var(--line);
 }
 
 .section-label {
-  color: var(--accent);
+  color: var(--teal);
   font-family: var(--mono);
-  font-size: .78rem;
-  text-transform: uppercase;
+  font-size: .77rem;
   letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
-h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  letter-spacing: -1px;
-  margin: 12px 0 35px;
+.section-title {
+  font-size: clamp(2rem,4vw,3rem);
+  letter-spacing: -1.5px;
+  margin: 12px 0 25px;
 }
 
 .section-intro {
   color: var(--muted);
-  max-width: 680px;
-  margin-top: -18px;
+  max-width: 720px;
   margin-bottom: 35px;
 }
 
+.about-copy {
+  max-width: 900px;
+  color: var(--muted);
+}
+
+.about-copy p + p {
+  margin-top: 18px;
+}
+
+/* PROJECTS */
+
 .projects {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2,1fr);
   gap: 20px;
 }
 
 .project {
-  padding: 27px;
-  background: var(--surface);
+  position: relative;
+  padding: 28px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 11px;
+  background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 75%), var(--surface);
   transition: .25s;
 }
 
 .project:hover {
-  border-color: var(--accent);
-  transform: translateY(-4px);
+  border-color: rgba(85,226,192,.55);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(0,0,0,.18);
 }
 
 .project .index {
+  color: var(--teal);
   font-family: var(--mono);
-  color: var(--accent);
-  font-size: .8rem;
+  font-size: .74rem;
+  letter-spacing: 1px;
 }
 
 .project h3 {
-  font-size: 1.35rem;
-  margin: 17px 0 10px;
+  font-size: 1.32rem;
+  margin: 18px 0 12px;
 }
 
 .project p {
   color: var(--muted);
-  font-size: .95rem;
+  font-size: .93rem;
 }
 
 .tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 20px;
+  margin-top: 22px;
 }
 
 .tags span {
+  padding: 5px 10px;
+  border-radius: 5px;
   border: 1px solid var(--line);
-  padding: 4px 10px;
-  border-radius: 4px;
-  color: var(--muted);
-  font-size: .75rem;
+  color: #b9c8dc;
+  font-size: .72rem;
+  background: rgba(255,255,255,.025);
 }
+
+/* CAPABILITIES */
 
 .capabilities {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
 }
 
 .capability {
   padding: 25px;
-  background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 10px;
+  background: var(--surface);
+  transition: .25s;
+}
+
+.capability:hover {
+  border-color: var(--teal);
+  transform: translateY(-4px);
+}
+
+.capability .symbol {
+  color: var(--teal);
+  font-size: 1.5rem;
+  margin-bottom: 13px;
 }
 
 .capability h3 {
-  font-size: 1.15rem;
+  font-size: 1.08rem;
+  margin-bottom: 10px;
 }
 
 .capability p {
   color: var(--muted);
-  font-size: .92rem;
+  font-size: .89rem;
 }
+
+/* TECHNOLOGY */
 
 .stack {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 11px;
 }
 
 .stack span {
-  background: var(--surface);
+  padding: 10px 15px;
   border: 1px solid var(--line);
-  padding: 10px 16px;
-  border-radius: 5px;
-  font-size: .9rem;
+  border-radius: 6px;
+  background: var(--surface);
+  color: #c6d4e7;
+  font-size: .86rem;
+  transition: .2s;
 }
+
+.stack span:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+/* EDUCATION */
 
 .credentials {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 35px;
+  gap: 30px;
 }
 
-.credentials h3 { margin-bottom: 15px; }
+.credential-box {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.credential-box h3 {
+  margin-bottom: 20px;
+}
 
 .credentials ul {
   padding-left: 20px;
   color: var(--muted);
 }
 
-.credentials li { margin-bottom: 12px; }
+.credentials li {
+  margin-bottom: 13px;
+}
+
+/* CONTACT */
 
 .contact {
-  background: var(--surface);
-  border: 1px solid var(--line);
   padding: 35px;
-  border-radius: 10px;
+  border: 1px solid rgba(85,226,192,.25);
+  border-radius: 12px;
+  background:
+    linear-gradient(120deg, rgba(85,226,192,.07), transparent 65%),
+    var(--surface);
 }
 
 .contact-grid {
@@ -327,57 +495,136 @@ h2 {
 
 .contact-item small {
   display: block;
-  color: var(--accent);
+  color: var(--teal);
   font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: 1px;
   margin-bottom: 7px;
 }
 
-.contact-item a {
+.contact-item a,
+.contact-item span {
   text-decoration: none;
   overflow-wrap: anywhere;
 }
 
-.contact-item a:hover { color: var(--accent); }
+.contact-item a:hover {
+  color: var(--teal);
+}
 
 .socials {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 30px;
+  gap: 20px;
+  margin-top: 32px;
 }
 
 .socials a {
-  border-bottom: 1px solid var(--accent);
+  color: var(--teal);
   text-decoration: none;
+  border-bottom: 1px solid rgba(85,226,192,.4);
   padding-bottom: 4px;
+  font-size: .9rem;
 }
 
+.socials a:hover {
+  color: var(--text);
+}
+
+/* FOOTER */
+
 footer {
+  padding: 28px 0;
   border-top: 1px solid var(--line);
-  padding: 30px 0;
   color: var(--muted);
-  font-size: .85rem;
+  font-size: .82rem;
 }
 
 .footer-content {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-@media(max-width: 800px) {
-  .hero { grid-template-columns: 1fr; padding-top: 75px; }
-  .projects, .capabilities { grid-template-columns: 1fr 1fr; }
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+  .hero {
+    padding-top: 75px;
+  }
+
+  .identity-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .capabilities {
+    grid-template-columns: repeat(2,1fr);
+  }
 }
 
-@media(max-width: 550px) {
-  nav { display: none; }
-  .projects, .capabilities, .credentials, .contact-grid {
+@media(max-width: 600px) {
+  .wrap {
+    width: 91%;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.8px;
+  }
+
+  .identity-grid,
+  .snapshot,
+  .projects,
+  .capabilities,
+  .credentials,
+  .contact-grid {
     grid-template-columns: 1fr;
   }
-  h1 { letter-spacing: -1.5px; }
-  section { padding: 60px 0; }
+
+  .identity-card {
+    min-height: 225px;
+    padding: 25px;
+  }
+
+  section.content-section {
+    padding: 62px 0;
+  }
+
+  .project,
+  .capability,
+  .credential-box {
+    padding: 23px;
+  }
+
+  .contact {
+    padding: 25px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+  }
 }
 </style>
 </head>
@@ -392,6 +639,7 @@ footer {
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#capabilities">Capabilities</a>
+      <a href="#technology">Technology</a>
       <a href="#credentials">Education</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -403,91 +651,131 @@ footer {
 <!-- HERO -->
 
 <div class="wrap">
-<section class="hero" id="home" style="border:0">
+<section class="hero" id="home">
 
-  <div>
+  <div class="hero-top">
     <div class="eyebrow">Systems Engineering / Business Technology</div>
 
     <h1>
-      Building technology that
-      <span>works for business.</span>
+      I build systems.<br>
+      I understand business.<br>
+      <span class="highlight">I connect both.</span>
     </h1>
 
     <p class="lead">
-      I'm Mista Nangabo, a Systems Engineer and Business Systems Analyst
-      specialising in enterprise applications, ERP development,
-      business process automation, system integrations and data solutions.
-      I translate business requirements into reliable systems that
-      improve operations, decision-making and service delivery.
+      I'm Mista Nangabo, a technology professional working across
+      system development and business systems analysis. I design,
+      develop and improve enterprise applications, automate business
+      processes, integrate platforms and translate operational
+      requirements into practical technology solutions.
     </p>
 
     <div class="actions">
       <a class="btn primary" href="#projects">Explore my work</a>
-      <a class="btn" href="#contact">Contact me</a>
+      <a class="btn secondary" href="#contact">Let's connect</a>
     </div>
   </div>
 
-  <aside class="hero-card">
-    <div class="eyebrow">Professional Snapshot</div>
+  <!-- TWO DISTINCT PROFESSIONAL ROLES -->
 
-    <h3>Technology. Systems. Solutions.</h3>
+  <div class="identity-grid">
 
-    <div class="item">
-      <div class="number">2,000+</div>
-      <p>Users supported through a business customer portal.</p>
+    <article class="identity-card developer">
+      <div class="identity-number">01 / ENGINEERING & DEVELOPMENT</div>
+      <h2>System Developer</h2>
+      <p>
+        Designing, developing, customising and integrating enterprise
+        applications. Turning technical requirements into working
+        software, reliable workflows and scalable systems.
+      </p>
+      <div class="identity-icon">&lt;/&gt;</div>
+    </article>
+
+    <article class="identity-card analyst">
+      <div class="identity-number">02 / BUSINESS & SYSTEMS</div>
+      <h2>Business Systems Analyst</h2>
+      <p>
+        Understanding business operations, analysing requirements,
+        mapping processes and designing technology solutions that
+        improve efficiency, visibility and decision-making.
+      </p>
+      <div class="identity-icon">BA</div>
+    </article>
+
+  </div>
+
+  <!-- PROFESSIONAL SNAPSHOT -->
+
+  <div class="snapshot">
+
+    <div class="snapshot-item">
+      <strong>2,000+</strong>
+      <span>Users supported through a business customer portal</span>
     </div>
 
-    <div class="item">
-      <div class="number">80%+</div>
-      <p>Reduction in processing effort through workflow automation.</p>
+    <div class="snapshot-item">
+      <strong>80%+</strong>
+      <span>Reduction in processing effort through automation</span>
     </div>
 
-    <div class="item">
-      <div class="number">6</div>
-      <p>Management workspaces designed for operational visibility.</p>
+    <div class="snapshot-item">
+      <strong>6</strong>
+      <span>Management workspaces designed for operational visibility</span>
     </div>
-  </aside>
+
+  </div>
 
 </section>
 </div>
 
 <!-- ABOUT -->
 
-<section id="about">
+<section class="content-section" id="about">
 <div class="wrap">
 
   <div class="section-label">01 / About</div>
-  <h2>Connecting business needs with technology.</h2>
+  <h2 class="section-title">Where technology meets business.</h2>
 
   <p class="section-intro">
-    My work sits at the intersection of information systems,
-    software development, business analysis and enterprise IT operations.
+    My professional work sits at the intersection of software
+    development, business analysis, enterprise systems and IT operations.
   </p>
 
-  <p>
-    I work across the full systems lifecycle: understanding business
-    requirements, analysing existing processes, designing solutions,
-    developing and configuring enterprise applications, integrating
-    external services, testing releases and supporting users.
-  </p>
+  <div class="about-copy">
 
-  <p>
-    My experience spans property technology, financial services,
-    enterprise resource planning, data management and technical support.
-    I particularly enjoy solving operational challenges through
-    automation, well-designed workflows and practical technology.
-  </p>
+    <p>
+      I work across the full systems lifecycle: understanding business
+      requirements, analysing existing processes, designing solutions,
+      developing and configuring enterprise applications, integrating
+      external services, testing releases and supporting users.
+    </p>
+
+    <p>
+      My experience spans property technology, financial services,
+      enterprise resource planning, data management and technical support.
+      I particularly enjoy solving operational challenges through
+      automation, well-designed workflows and practical technology.
+    </p>
+
+    <p>
+      I believe effective technology is not simply about writing code
+      or implementing software. It is about understanding the problem,
+      building the right solution and ensuring that people and businesses
+      can use it effectively.
+    </p>
+
+  </div>
 
 </div>
 </section>
 
 <!-- PROJECTS -->
 
-<section id="projects">
+<section class="content-section" id="projects">
 <div class="wrap">
 
   <div class="section-label">02 / Selected Work</div>
-  <h2>Systems I've worked on.</h2>
+  <h2 class="section-title">Systems I've worked on.</h2>
 
   <p class="section-intro">
     Selected enterprise solutions, integrations and business
@@ -506,8 +794,10 @@ footer {
         and customer notifications.
       </p>
       <div class="tags">
-        <span>ERPNext</span><span>Frappe</span>
-        <span>Python</span><span>JavaScript</span>
+        <span>ERPNext</span>
+        <span>Frappe</span>
+        <span>Python</span>
+        <span>JavaScript</span>
       </div>
     </article>
 
@@ -521,7 +811,8 @@ footer {
         and improving document consistency.
       </p>
       <div class="tags">
-        <span>Workflow Automation</span><span>Python</span>
+        <span>Workflow Automation</span>
+        <span>Python</span>
         <span>Google Docs API</span>
       </div>
     </article>
@@ -535,8 +826,10 @@ footer {
         processing and financial operations.
       </p>
       <div class="tags">
-        <span>M-Pesa</span><span>REST APIs</span>
-        <span>ERPNext</span><span>Python</span>
+        <span>M-Pesa</span>
+        <span>REST APIs</span>
+        <span>ERPNext</span>
+        <span>Python</span>
       </div>
     </article>
 
@@ -550,8 +843,10 @@ footer {
         locations.
       </p>
       <div class="tags">
-        <span>Africa's Talking</span><span>API Integration</span>
-        <span>Frappe</span><span>SQL</span>
+        <span>Africa's Talking</span>
+        <span>API Integration</span>
+        <span>Frappe</span>
+        <span>SQL</span>
       </div>
     </article>
 
@@ -564,8 +859,10 @@ footer {
         collections, operations and departmental performance.
       </p>
       <div class="tags">
-        <span>SQL</span><span>Data Analysis</span>
-        <span>ERPNext Insights</span><span>Dashboards</span>
+        <span>SQL</span>
+        <span>Data Analysis</span>
+        <span>ERPNext Insights</span>
+        <span>Dashboards</span>
       </div>
     </article>
 
@@ -578,8 +875,10 @@ footer {
         approvals, system records and document print formats.
       </p>
       <div class="tags">
-        <span>Workflow Design</span><span>ERPNext</span>
-        <span>RBAC</span><span>Document Management</span>
+        <span>Workflow Design</span>
+        <span>ERPNext</span>
+        <span>RBAC</span>
+        <span>Document Management</span>
       </div>
     </article>
 
@@ -592,8 +891,10 @@ footer {
         development at FineSoft Afrika.
       </p>
       <div class="tags">
-        <span>ERP Development</span><span>Python</span>
-        <span>Frappe</span><span>SQL</span>
+        <span>ERP Development</span>
+        <span>Python</span>
+        <span>Frappe</span>
+        <span>SQL</span>
       </div>
     </article>
 
@@ -606,8 +907,10 @@ footer {
         technical documentation and root cause analysis.
       </p>
       <div class="tags">
-        <span>ITIL 4</span><span>System Administration</span>
-        <span>Linux</span><span>RCA</span>
+        <span>ITIL 4</span>
+        <span>System Administration</span>
+        <span>Linux</span>
+        <span>RCA</span>
       </div>
     </article>
 
@@ -617,23 +920,26 @@ footer {
 
 <!-- CAPABILITIES -->
 
-<section id="capabilities">
+<section class="content-section" id="capabilities">
 <div class="wrap">
 
   <div class="section-label">03 / What I Do</div>
-  <h2>Technical capabilities.</h2>
+  <h2 class="section-title">Technical capabilities.</h2>
 
   <div class="capabilities">
 
     <article class="capability">
-      <h3>Enterprise Systems</h3>
+      <div class="symbol">&lt;/&gt;</div>
+      <h3>System Development</h3>
       <p>
-        ERP implementation, customisation, application development,
-        configuration, administration and business system support.
+        Enterprise application development, custom modules,
+        software configuration, application enhancements
+        and technical implementation.
       </p>
     </article>
 
     <article class="capability">
+      <div class="symbol">⌘</div>
       <h3>Business Systems Analysis</h3>
       <p>
         Requirements gathering, process mapping, business process
@@ -642,14 +948,16 @@ footer {
     </article>
 
     <article class="capability">
-      <h3>Software Development</h3>
+      <div class="symbol">⚙</div>
+      <h3>Enterprise Systems</h3>
       <p>
-        Python, JavaScript, SQL, custom modules, API development
-        and application integrations.
+        ERP implementation, customisation, application
+        administration, configuration and business system support.
       </p>
     </article>
 
     <article class="capability">
+      <div class="symbol">⇄</div>
       <h3>Automation & Integration</h3>
       <p>
         Workflow automation, REST APIs, payment integrations,
@@ -658,6 +966,7 @@ footer {
     </article>
 
     <article class="capability">
+      <div class="symbol">▤</div>
       <h3>Data & Reporting</h3>
       <p>
         SQL reporting, data analysis, operational dashboards,
@@ -666,6 +975,7 @@ footer {
     </article>
 
     <article class="capability">
+      <div class="symbol">⌘</div>
       <h3>Enterprise IT Operations</h3>
       <p>
         System administration, user access management, technical
@@ -677,13 +987,18 @@ footer {
 </div>
 </section>
 
-<!-- TECHNOLOGY STACK -->
+<!-- TECHNOLOGY -->
 
-<section id="technology">
+<section class="content-section" id="technology">
 <div class="wrap">
 
   <div class="section-label">04 / Technology</div>
-  <h2>Tools & technologies.</h2>
+  <h2 class="section-title">Tools & technologies.</h2>
+
+  <p class="section-intro">
+    Technologies, platforms and frameworks I have worked with
+    across development, enterprise systems and IT operations.
+  </p>
 
   <div class="stack">
     <span>ERPNext</span>
@@ -710,15 +1025,15 @@ footer {
 
 <!-- EDUCATION -->
 
-<section id="credentials">
+<section class="content-section" id="credentials">
 <div class="wrap">
 
   <div class="section-label">05 / Education & Credentials</div>
-  <h2>Professional development.</h2>
+  <h2 class="section-title">Learning. Building. Growing.</h2>
 
   <div class="credentials">
 
-    <div>
+    <div class="credential-box">
       <h3>Education</h3>
       <ul>
         <li>
@@ -728,7 +1043,7 @@ footer {
       </ul>
     </div>
 
-    <div>
+    <div class="credential-box">
       <h3>Certifications & Professional Development</h3>
       <ul>
         <li>ITIL 4 Foundation</li>
@@ -746,11 +1061,11 @@ footer {
 
 <!-- CONTACT -->
 
-<section id="contact">
+<section class="content-section" id="contact">
 <div class="wrap">
 
   <div class="section-label">06 / Get in Touch</div>
-  <h2>Let's build something meaningful.</h2>
+  <h2 class="section-title">Let's build something meaningful.</h2>
 
   <p class="section-intro">
     Open to professional conversations, technology collaborations,
@@ -814,7 +1129,7 @@ footer {
 <footer>
 <div class="wrap footer-content">
   <span>© <span id="year"></span> Mista Nangabo.</span>
-  <span>Systems Engineering · Business Technology · Development</span>
+  <span>System Development · Business Analysis · Enterprise Technology</span>
 </div>
 </footer>
 
