@@ -1,22 +1,26 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b2b">
-<meta name="description" content="Nangabo Mista is an Enterprise Systems Engineer focused on ERPNext, business systems analysis, software engineering, data, integrations and automation.">
+<meta name="description" content="Mista Nangabo is a technology professional working across enterprise systems, software engineering, data, information management and digital transformation. Explore OpsBridge Systems for ERP, AI, software, automation and technology solutions in Kenya and beyond.">
+<meta name="keywords" content="Mista Nangabo, OpsBridge Systems, enterprise technology, ERP systems Kenya, ERPNext implementation, Odoo ERP, AI solutions Kenya, AI integration, AI agents, software engineering, custom software development, business process automation, systems integration, API development, cloud infrastructure, data engineering, business intelligence, IT consulting, digital transformation Nairobi">
+<meta name="author" content="Mista Nangabo">
+<meta property="og:site_name" content="Mista Nangabo | OpsBridge Systems">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nangabo Mista | Enterprise Systems Engineer">
-<meta property="og:description" content="Building intelligent systems for better business operations through enterprise applications, automation, integrations and data.">
+<meta property="og:title" content="Mista Nangabo & OpsBridge Systems | Enterprise Technology, ERP and AI">
+<meta property="og:description" content="Two distinct identities: Mista Nangabo’s professional portfolio and OpsBridge Systems, an emerging enterprise technology, ERP, AI and software engineering initiative.">
 <meta property="og:url" content="https://mista-nangabo.vercel.app/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://mista-nangabo.vercel.app/">
-<title>Nangabo Mista | Enterprise Systems Engineer</title>
+<title>Mista Nangabo & OpsBridge Systems | Enterprise Technology, ERP & AI</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -27,13 +31,13 @@
   --blue: #173b68;
   --blue-bright: #2863a2;
 
-  --bg: #101b2b;
-  --surface: #172438;
-  --surface-2: #1d2d43;
-  --surface-3: #26384f;
-  --text: #edf2f5;
-  --muted: #9baab7;
-  --line: rgba(190,210,225,.15);
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-2: #edf2f7;
+  --surface-3: #e4ebf3;
+  --text: #17263b;
+  --muted: #607087;
+  --line: rgba(23,38,59,.12);
   --white: #fff;
   --shadow: 0 24px 70px rgba(0,0,0,.25);
   --radius: 18px;
@@ -61,7 +65,7 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: "DM Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   line-height: 1.65;
   overflow-x: hidden;
   transition: background .25s, color .25s;
@@ -74,14 +78,14 @@ button { cursor: pointer; }
 :focus-visible { outline: 2px solid #65d6c4; outline-offset: 3px; }
 
 .container { width: min(1160px, 90%); margin: auto; }
-.mono { font-family: "DM Mono", monospace; }
-.display { font-family: "Space Grotesk", sans-serif; }
+.mono { font-family: "IBM Plex Mono", monospace; }
+.display { font-family: "Manrope", sans-serif; }
 .section { padding: 110px 0; }
 .section-heading { max-width: 720px; margin-bottom: 48px; }
 
 .eyebrow {
   color: #69ae87;
-  font-family: "DM Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-size: .75rem;
   letter-spacing: .13em;
   text-transform: uppercase;
@@ -99,7 +103,7 @@ button { cursor: pointer; }
 }
 
 .section-title {
-  font: 600 clamp(2rem, 5vw, 3.2rem)/1.12 "Space Grotesk", sans-serif;
+  font: 600 clamp(2rem, 5vw, 3.2rem)/1.12 "Manrope", sans-serif;
   letter-spacing: -.045em;
 }
 
@@ -138,7 +142,7 @@ button { cursor: pointer; }
 
 .tag {
   display: inline-block;
-  font: .72rem "DM Mono", monospace;
+  font: .72rem "IBM Plex Mono", monospace;
   padding: 5px 9px;
   border-radius: 5px;
   background: rgba(40,118,80,.15);
@@ -169,7 +173,7 @@ header {
 }
 
 .brand {
-  font: 700 1.05rem "Space Grotesk", sans-serif;
+  font: 700 1.05rem "Manrope", sans-serif;
   letter-spacing: -.04em;
 }
 .brand span { color: #65a980; }
@@ -241,7 +245,7 @@ header {
   border: 1px solid var(--line);
   padding: 7px 12px;
   border-radius: 30px;
-  font: .72rem "DM Mono", monospace;
+  font: .72rem "IBM Plex Mono", monospace;
   color: var(--muted);
   margin-bottom: 26px;
 }
@@ -255,7 +259,7 @@ header {
 }
 
 .hero h1 {
-  font: 700 clamp(3rem, 6.5vw, 5.5rem)/.99 "Space Grotesk", sans-serif;
+  font: 700 clamp(3rem, 6.5vw, 5.5rem)/.99 "Manrope", sans-serif;
   letter-spacing: -.07em;
   max-width: 650px;
 }
@@ -278,7 +282,7 @@ header {
   gap: 24px;
   flex-wrap: wrap;
   color: var(--muted);
-  font: .74rem "DM Mono", monospace;
+  font: .74rem "IBM Plex Mono", monospace;
 }
 
 .hero-meta span { display: flex; gap: 8px; align-items: center; }
@@ -304,7 +308,7 @@ header {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font: .7rem "DM Mono", monospace;
+  font: .7rem "IBM Plex Mono", monospace;
   border-bottom: 1px solid var(--line);
   padding-bottom: 15px;
 }
@@ -320,8 +324,8 @@ header {
   z-index: 2;
 }
 
-.arch-node strong { display: block; font: 600 .83rem "Space Grotesk"; }
-.arch-node small { color: var(--muted); font: .64rem "DM Mono"; }
+.arch-node strong { display: block; font: 600 .83rem "Manrope"; }
+.arch-node small { color: var(--muted); font: .64rem "IBM Plex Mono"; }
 
 .arch-node.primary {
   left: 50%;
@@ -354,7 +358,7 @@ header {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font: .65rem "DM Mono", monospace;
+  font: .65rem "IBM Plex Mono", monospace;
 }
 
 /* ROLE CARDS */
@@ -375,8 +379,8 @@ header {
 }
 .role-card:hover { transform: translateY(-4px); border-color: rgba(91,175,128,.4); }
 
-.role-number { font: .75rem "DM Mono"; color: var(--muted); }
-.role-card h3 { font: 600 1.35rem "Space Grotesk"; margin: 14px 0 10px; }
+.role-number { font: .75rem "IBM Plex Mono"; color: var(--muted); }
+.role-card h3 { font: 600 1.35rem "Manrope"; margin: 14px 0 10px; }
 .role-card p { color: var(--muted); font-size: .9rem; }
 .role-card .role-line { height: 3px; width: 42px; margin-top: 22px; background: var(--green-bright); }
 .role-card:nth-child(2) .role-line { background: var(--blue-bright); }
@@ -397,7 +401,7 @@ header {
 }
 
 .metric { text-align: center; }
-.metric strong { font: 700 clamp(2rem,4vw,2.8rem) "Space Grotesk"; display: block; }
+.metric strong { font: 700 clamp(2rem,4vw,2.8rem) "Manrope"; display: block; }
 .metric:nth-child(1) strong { color: #70b88d; }
 .metric:nth-child(2) strong { color: #769fd0; }
 .metric:nth-child(3) strong { color: #bc6c77; }
@@ -427,8 +431,8 @@ header {
   align-items: center;
   gap: 15px;
 }
-.capability strong { font: 500 .92rem "Space Grotesk"; }
-.capability span { color: var(--muted); font: .68rem "DM Mono"; text-align: right; }
+.capability strong { font: 500 .92rem "Manrope"; }
+.capability span { color: var(--muted); font: .68rem "IBM Plex Mono"; text-align: right; }
 
 /* PROJECTS */
 
@@ -505,7 +509,7 @@ header {
 .visual-ops { background: linear-gradient(135deg,#243b30,#34222c); }
 
 .visual-label {
-  font: .68rem "DM Mono", monospace;
+  font: .68rem "IBM Plex Mono", monospace;
   color: rgba(255,255,255,.75);
 }
 
@@ -528,11 +532,11 @@ header {
 
 .project-body { padding: 23px; }
 .project-meta { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.project-meta span { color: var(--muted); font: .68rem "DM Mono"; }
-.project-body h3 { font: 600 1.2rem "Space Grotesk"; margin-bottom: 10px; }
+.project-meta span { color: var(--muted); font: .68rem "IBM Plex Mono"; }
+.project-body h3 { font: 600 1.2rem "Manrope"; margin-bottom: 10px; }
 .project-body p { color: var(--muted); font-size: .86rem; min-height: 72px; }
 .tech-tags { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 17px; }
-.tech-tags span { font: .67rem "DM Mono"; color: var(--muted); background: var(--surface-2); padding: 5px 8px; border-radius: 5px; }
+.tech-tags span { font: .67rem "IBM Plex Mono"; color: var(--muted); background: var(--surface-2); padding: 5px 8px; border-radius: 5px; }
 .no-results { display: none; color: var(--muted); padding: 30px; text-align: center; }
 
 /* TECH LAB */
@@ -560,8 +564,8 @@ header {
   flex-wrap: wrap;
 }
 
-.lab-head strong { font: 600 .9rem "Space Grotesk"; }
-.lab-head span { color: var(--muted); font: .7rem "DM Mono"; }
+.lab-head strong { font: 600 .9rem "Manrope"; }
+.lab-head span { color: var(--muted); font: .7rem "IBM Plex Mono"; }
 
 .lab-content {
   display: grid;
@@ -589,7 +593,7 @@ header {
 .lab-tab.active { background: rgba(23,77,53,.35); color: #82c69b; }
 
 .lab-demo { padding: 25px; }
-.lab-demo h3 { font: 600 1.25rem "Space Grotesk"; margin-bottom: 8px; }
+.lab-demo h3 { font: 600 1.25rem "Manrope"; margin-bottom: 8px; }
 .lab-demo p { color: var(--muted); font-size: .88rem; margin-bottom: 19px; }
 
 .demo-code {
@@ -598,13 +602,13 @@ header {
   border: 1px solid var(--line);
   border-radius: 9px;
   padding: 18px;
-  font: .76rem/1.9 "DM Mono", monospace;
+  font: .76rem/1.9 "IBM Plex Mono", monospace;
   white-space: pre-wrap;
   overflow-x: auto;
 }
 
 .demo-actions { margin-top: 17px; display: flex; gap: 10px; flex-wrap: wrap; }
-.demo-output { margin-top: 15px; color: #7ec79b; font: .76rem "DM Mono"; min-height: 20px; }
+.demo-output { margin-top: 15px; color: #7ec79b; font: .76rem "IBM Plex Mono"; min-height: 20px; }
 
 /* SKILLS */
 
@@ -620,10 +624,10 @@ header {
   border-radius: 13px;
   padding: 23px;
 }
-.skill-group h3 { font: 600 1.02rem "Space Grotesk"; margin-bottom: 16px; }
+.skill-group h3 { font: 600 1.02rem "Manrope"; margin-bottom: 16px; }
 .skill-group p { color: var(--muted); font-size: .83rem; margin-bottom: 10px; }
 .skill-group p:last-child { margin-bottom: 0; }
-.skill-group .skill-mark { color: #72b78c; font: .7rem "DM Mono"; margin-bottom: 12px; display: block; }
+.skill-group .skill-mark { color: #72b78c; font: .7rem "IBM Plex Mono"; margin-bottom: 12px; display: block; }
 
 /* INSIGHTS */
 
@@ -636,7 +640,7 @@ header {
   border-radius: 13px;
 }
 .insight-card .mono { color: #70b88d; font-size: .7rem; }
-.insight-card h3 { font: 600 1.12rem "Space Grotesk"; margin: 14px 0 10px; }
+.insight-card h3 { font: 600 1.12rem "Manrope"; margin: 14px 0 10px; }
 .insight-card p { color: var(--muted); font-size: .84rem; }
 .insight-card small { display: inline-block; margin-top: 17px; color: var(--muted); }
 
@@ -652,8 +656,8 @@ header {
   border-bottom: 1px solid var(--line);
 }
 
-.timeline-date { color: #70b88d; font: .75rem "DM Mono"; padding-top: 4px; }
-.timeline-item h3 { font: 600 1.08rem "Space Grotesk"; margin-bottom: 5px; }
+.timeline-date { color: #70b88d; font: .75rem "IBM Plex Mono"; padding-top: 4px; }
+.timeline-item h3 { font: 600 1.08rem "Manrope"; margin-bottom: 5px; }
 .timeline-item p { color: var(--muted); font-size: .86rem; }
 .timeline-item .org { color: #7295bd; font-size: .79rem; margin-bottom: 8px; }
 
@@ -690,7 +694,7 @@ header {
 }
 
 .contact-panel h2 {
-  font: 600 clamp(2.1rem,5vw,3.5rem)/1.08 "Space Grotesk";
+  font: 600 clamp(2.1rem,5vw,3.5rem)/1.08 "Manrope";
   letter-spacing: -.05em;
 }
 .contact-panel p { color: var(--muted); margin-top: 17px; max-width: 450px; }
@@ -705,7 +709,7 @@ header {
   overflow-wrap: anywhere;
 }
 .contact-link:hover { border-color: #5baf80; }
-.contact-link small { display: block; color: var(--muted); font: .68rem "DM Mono"; }
+.contact-link small { display: block; color: var(--muted); font: .68rem "IBM Plex Mono"; }
 .contact-link strong { font-size: .87rem; font-weight: 500; }
 
 footer {
@@ -800,7 +804,240 @@ footer .brand { font-size: .95rem; }
   .project-search { width: 100%; }
   .hero-meta { gap: 13px; }
 }
+
+
+/* BUSINESS WEBSITE DESIGN SYSTEM */
+:root {
+  --green: #12665d;
+  --green-bright: #0f887b;
+  --blue: #183b66;
+  --blue-bright: #2d5f95;
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-2: #edf2f7;
+  --surface-3: #e4ebf3;
+  --text: #17263b;
+  --muted: #607087;
+  --line: rgba(23,38,59,.12);
+  --shadow: 0 18px 55px rgba(22,42,67,.09);
+  --radius: 14px;
+}
+body { font-family: "Inter", sans-serif; font-size: 15px; line-height: 1.7; }
+h1,h2,h3,.brand,.display,.section-title { font-family: "Manrope", sans-serif; }
+.mono,.eyebrow,.role-number,.arch-top,.arch-footer,.metric span,.project-meta span,.visual-label,.timeline-date,.skill-mark { font-family: "IBM Plex Mono", monospace; }
+header { background: rgba(255,255,255,.94); border-bottom-color: rgba(23,38,59,.09); box-shadow: 0 4px 24px rgba(20,40,65,.035); }
+[data-theme="light"] header { background: rgba(255,255,255,.94); }
+.brand { font-size: .94rem; letter-spacing: -.045em; color: #17263b; }
+.brand span { color: #138477; }
+.nav-links a { color: #586980; font-size: .81rem; font-weight: 600; }
+.nav-links a:hover,.nav-links a.active { color: #0f887b; }
+.nav-actions .icon-btn,.nav-actions .menu-btn { background: #fff; color: #20334c; border-color: rgba(23,38,59,.14); }
+.hero { min-height: 700px; padding-top: 145px; background: linear-gradient(180deg,#fff 0%,#f5f8fc 100%); }
+.hero::before { background: radial-gradient(circle,rgba(15,136,123,.12),transparent 69%); }
+.hero h1 { color: #152740; font-weight: 800; letter-spacing: -.065em; line-height: 1.04; }
+.hero h1 .green { color: #0f887b; }
+.hero h1 .blue { color: #315f91; }
+.hero-copy { color: #586b83; font-size: 1.02rem; line-height: 1.8; }
+.status { background: rgba(15,136,123,.06); border-color: rgba(15,136,123,.17); color: #456477; }
+.status-dot { background: #0f9b83; box-shadow: 0 0 0 4px rgba(15,155,131,.12); }
+.eyebrow { color: #0e8075; font-weight: 500; letter-spacing: .09em; }
+.btn { border-radius: 7px; padding: 13px 20px; }
+.btn-primary { background: #116b62; box-shadow: 0 8px 20px rgba(17,107,98,.15); }
+.btn-primary:hover { background: #0d8175; }
+.btn-outline { border-color: rgba(23,38,59,.18); background: #fff; color: #243852; }
+.hero-meta { color: #64758b; }
+.architecture { background-color: #fff; border-color: rgba(23,38,59,.12); box-shadow: 0 24px 60px rgba(26,48,74,.10); }
+.arch-node { background: #fff; box-shadow: 0 8px 22px rgba(26,48,74,.08); border-color: rgba(23,38,59,.13); }
+.arch-node.primary { background: linear-gradient(135deg,#e5f4f1,#fff); border-color: rgba(15,136,123,.42); }
+.arch-node strong { color: #1b3049; }
+.arch-top,.arch-footer { color: #6b7c91; }
+.roles { gap: 18px; margin-top: 52px; }
+.role-card { background: #fff; border-color: rgba(23,38,59,.11); box-shadow: 0 8px 28px rgba(26,48,74,.045); border-radius: 12px; }
+.role-card:hover { border-color: rgba(15,136,123,.35); box-shadow: 0 14px 32px rgba(26,48,74,.08); }
+.role-card h3 { color: #1a2d45; }
+.metrics { background: #fff; border-color: rgba(23,38,59,.10); }
+.metric strong { color: #12665d !important; }
+.metric span { font-family: "Inter",sans-serif; color: #607087; }
+.trust-strip { background: #172b43; color: #eaf1f7; padding: 17px 0; }
+.trust-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; font:600 .68rem "IBM Plex Mono",monospace; letter-spacing:.06em; }
+.trust-inner i { width:4px; height:4px; border-radius:50%; background:#40b4a4; }
+.section { padding: 96px 0; }
+.section-title { color: #172a43; font-weight: 750; letter-spacing: -.05em; }
+.section-description,.about-copy p,.project-body p,.insight-card p,.timeline-item p { color: #607087; }
+.capability,.skill-group,.insight-card,.credential { background:#fff; border-color:rgba(23,38,59,.10); box-shadow:0 5px 20px rgba(26,48,74,.035); }
+.capability strong,.skill-group h3,.insight-card h3,.timeline-item h3 { color:#1b3049; }
+.projects-section { background:#edf2f7; }
+.project-card { background:#fff; border-color:rgba(23,38,59,.10); box-shadow:0 7px 24px rgba(26,48,74,.045); }
+.project-visual { filter:saturate(.78); }
+.project-body h3 { color:#1b3049; }
+.project-search { background:#fff; color:#17263b; }
+.filter-btn { color:#53677f; }
+.filter-btn.active,.filter-btn:hover { background:#12665d; border-color:#12665d; }
+.lab-section { background:#f5f7fb; }
+.lab-panel { background:#fff; border-color:rgba(23,38,59,.12); box-shadow:0 8px 30px rgba(26,48,74,.045); }
+.lab-head,.lab-tabs { border-color:rgba(23,38,59,.10); }
+.lab-head strong,.lab-demo h3 { color:#1b3049; }
+.lab-tab { color:#607087; }
+.lab-tab.active { background:#e7f4f1; color:#116b62; }
+.timeline-item { border-color:rgba(23,38,59,.11); }
+.timeline-date { color:#147d72; }
+.timeline-item .org { color:#47739e; }
+.contact-section { background:linear-gradient(120deg,#e6f2f0,#eef3f9 55%,#f4edf0); border-color:rgba(23,38,59,.10); }
+.contact-panel { background:#fff; border-color:rgba(23,38,59,.11); box-shadow:0 16px 48px rgba(26,48,74,.07); }
+.contact-panel h2 { color:#172a43; }
+.contact-link { background:#f7f9fc; border-color:rgba(23,38,59,.10); }
+.contact-link strong { color:#203650; }
+footer { background:#14263d; border:0; }
+footer p { color:#b4c1d0; }
+footer .brand { color:#fff; }
+footer .brand span { color:#52b9a9; }
+:focus-visible { outline-color:#0f887b; }
+[data-theme="dark"] {
+  --bg:#101b2b; --surface:#172438; --surface-2:#1d2d43; --surface-3:#26384f;
+  --text:#edf2f5; --muted:#9baab7; --line:rgba(190,210,225,.15);
+  --shadow:0 24px 70px rgba(0,0,0,.25);
+}
+[data-theme="dark"] header { background:rgba(16,27,43,.94); }
+[data-theme="dark"] .brand,[data-theme="dark"] .hero h1,[data-theme="dark"] .section-title,
+[data-theme="dark"] .role-card h3,[data-theme="dark"] .capability strong,
+[data-theme="dark"] .skill-group h3,[data-theme="dark"] .insight-card h3,
+[data-theme="dark"] .timeline-item h3,[data-theme="dark"] .contact-panel h2 { color:#edf2f5; }
+[data-theme="dark"] .hero { background:linear-gradient(180deg,#101b2b,#142237); }
+[data-theme="dark"] .hero-copy,[data-theme="dark"] .section-description,
+[data-theme="dark"] .about-copy p,[data-theme="dark"] .project-body p,
+[data-theme="dark"] .insight-card p,[data-theme="dark"] .timeline-item p { color:#a9b7c6; }
+[data-theme="dark"] .role-card,[data-theme="dark"] .capability,[data-theme="dark"] .skill-group,
+[data-theme="dark"] .insight-card,[data-theme="dark"] .credential,[data-theme="dark"] .project-card,
+[data-theme="dark"] .lab-panel,[data-theme="dark"] .contact-panel { background:#172438; border-color:rgba(190,210,225,.15); }
+[data-theme="dark"] .projects-section,[data-theme="dark"] .lab-section { background:#101b2b; }
+[data-theme="dark"] .metrics,[data-theme="dark"] .architecture,[data-theme="dark"] .arch-node { background:#172438; }
+[data-theme="dark"] .arch-node strong,[data-theme="dark"] .contact-link strong { color:#edf2f5; }
+[data-theme="dark"] .contact-link,[data-theme="dark"] .project-search { background:#101b2b; color:#edf2f5; }
+[data-theme="dark"] .nav-links { background:#172438; }
+[data-theme="dark"] .nav-links a { color:#b5c2d0; }
+[data-theme="dark"] .nav-actions .icon-btn { background:#172438; color:#edf2f5; }
+[data-theme="dark"] .contact-section { background:linear-gradient(120deg,#142c36,#14243b); }
+@media(max-width:760px) {
+  .nav-links { background:#fff; box-shadow:0 14px 25px rgba(20,40,65,.08); }
+  .trust-inner { justify-content:center; text-align:center; }
+  .trust-inner i { display:none; }
+  .section { padding:76px 0; }
+}
+
+
+/* OPSBRIDGE SYSTEMS — MODERN TECHNOLOGY & ENGINEERING IDENTITY */
+.nav-links a.nav-business { color:#55c5e8; font-weight:700; }
+.nav-links a.nav-business:hover { color:#8be1fa; }
+.opsbridge-section { position:relative; isolation:isolate; overflow:hidden; padding:112px 0 72px; color:#eaf2fb; background:#07111f; }
+.opsbridge-section:before { content:""; position:absolute; inset:0; z-index:-2; opacity:.28; background-image:linear-gradient(rgba(96,153,196,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(96,153,196,.09) 1px,transparent 1px); background-size:48px 48px; mask-image:linear-gradient(to bottom,black,transparent 85%); }
+.ops-grid-glow { position:absolute; z-index:-1; width:780px; height:780px; right:-240px; top:-190px; border-radius:50%; background:radial-gradient(circle,rgba(0,153,220,.17),rgba(68,76,210,.07) 42%,transparent 70%); pointer-events:none; }
+.ops-container { position:relative; }
+.ops-topline,.ops-divider { display:flex; justify-content:space-between; align-items:center; gap:20px; color:#8ea5bc; font:500 .68rem "IBM Plex Mono",monospace; letter-spacing:.12em; }
+.ops-kicker { display:flex; align-items:center; gap:10px; color:#75d5ee; }
+.ops-kicker i { display:inline-block; width:7px; height:7px; border-radius:50%; background:#48d6bb; box-shadow:0 0 14px #48d6bb; }
+.ops-hero { display:grid; grid-template-columns:1.05fr .95fr; gap:50px; align-items:center; padding:85px 0 90px; }
+.ops-wordmark { display:flex; align-items:center; gap:13px; font:700 1.08rem "Manrope",sans-serif; letter-spacing:.09em; color:#f5f9ff; }
+.ops-wordmark b { color:#61cce8; font-weight:700; }
+.ops-mark { display:grid; place-items:center; width:43px; height:43px; border:1px solid rgba(83,206,238,.55); border-radius:12px; color:#65d6f1; font-size:1.3rem; background:linear-gradient(145deg,rgba(46,178,224,.2),rgba(72,89,196,.12)); box-shadow:0 0 35px rgba(44,172,220,.12); }
+.ops-overline,.ops-service-index { display:block; color:#71cce8; font:500 .67rem "IBM Plex Mono",monospace; letter-spacing:.12em; }
+.ops-overline { margin-top:38px; }
+.ops-hero h2 { margin-top:18px; color:#f5f8fc; font:700 clamp(2.45rem,5.2vw,4.65rem)/1.06 "Manrope",sans-serif; letter-spacing:-.065em; }
+.ops-hero h2 span { color:#63c9e8; }
+.ops-lead { max-width:660px; margin-top:24px; color:#c4d3e2; font-size:1.07rem; line-height:1.8; }
+.ops-supporting { max-width:640px; margin-top:14px; color:#8fa4b9; font-size:.92rem; line-height:1.85; }
+.ops-actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:30px; }
+.ops-btn { display:inline-flex; align-items:center; justify-content:center; gap:17px; min-height:48px; padding:0 19px; border-radius:7px; font-size:.82rem; font-weight:700; transition:transform .2s,border-color .2s,background .2s; }
+.ops-btn:hover { transform:translateY(-3px); }
+.ops-btn-primary { color:#061421; background:linear-gradient(110deg,#70d8ee,#79b9ff); box-shadow:0 10px 35px rgba(69,183,227,.16); }
+.ops-btn-primary:hover { background:linear-gradient(110deg,#9ceafa,#a0cbff); }
+.ops-btn-ghost { color:#d6e4f1; border:1px solid rgba(157,186,211,.28); }
+.ops-btn-ghost:hover { border-color:#68cce8; }
+.ops-visual { position:relative; min-height:430px; display:grid; place-items:center; }
+.ops-visual:before { content:""; position:absolute; width:340px; height:340px; border-radius:50%; background:radial-gradient(circle,rgba(36,156,218,.15),transparent 70%); }
+.ops-orbit { position:absolute; border:1px solid rgba(94,183,223,.2); border-radius:50%; transform:rotate(-24deg); }
+.orbit-one { width:350px; height:190px; } .orbit-two { width:350px; height:190px; transform:rotate(36deg); } .orbit-three { width:275px; height:275px; border-style:dashed; border-color:rgba(101,193,224,.18); }
+.ops-core { position:relative; z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center; width:142px; height:142px; border:1px solid rgba(95,213,239,.65); border-radius:32px; background:linear-gradient(145deg,#142c45,#0b1b2d); box-shadow:0 0 65px rgba(45,177,222,.18),inset 0 0 30px rgba(72,168,222,.08); }
+.ops-core strong { color:#f1fbff; font:800 1.7rem "Manrope",sans-serif; letter-spacing:.08em; } .ops-core small { margin-top:7px; color:#72cde7; text-align:center; font:500 .52rem/1.5 "IBM Plex Mono",monospace; letter-spacing:.12em; }
+.core-pulse { width:7px; height:7px; margin-bottom:9px; border-radius:50%; background:#53e0c0; box-shadow:0 0 13px #53e0c0; }
+.ops-node { position:absolute; z-index:3; display:flex; flex-direction:column; min-width:112px; padding:12px 15px; border:1px solid rgba(121,171,205,.24); border-radius:9px; background:rgba(13,31,50,.94); box-shadow:0 15px 35px rgba(0,0,0,.22); }
+.ops-node span { color:#65c9e8; font:500 .58rem "IBM Plex Mono",monospace; } .ops-node b { margin-top:4px; color:#edf6ff; font:700 .92rem "Manrope",sans-serif; } .ops-node small { margin-top:2px; color:#829bb2; font:500 .53rem "IBM Plex Mono",monospace; letter-spacing:.08em; }
+.node-erp { top:35px; left:8%; } .node-ai { top:35px; right:5%; } .node-cloud { bottom:45px; left:5%; } .node-data { bottom:45px; right:6%; }
+.ops-visual-caption { position:absolute; bottom:0; color:#718da7; font:500 .57rem "IBM Plex Mono",monospace; letter-spacing:.13em; text-align:center; }
+.ops-divider { padding:17px 0; border-top:1px solid rgba(139,174,202,.2); border-bottom:1px solid rgba(139,174,202,.2); }
+.ops-services { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; margin-top:28px; background:rgba(125,167,199,.16); border:1px solid rgba(125,167,199,.16); }
+.ops-service { min-height:300px; padding:25px 22px; background:#0b1a2b; transition:background .2s,transform .2s; }
+.ops-service:hover { position:relative; z-index:1; background:#10263c; transform:translateY(-3px); }
+.ops-service-index { min-height:28px; color:#70bdd7; font-size:.59rem; }
+.ops-service-icon { display:grid; place-items:center; width:42px; height:42px; margin:20px 0 18px; border:1px solid rgba(91,194,224,.3); border-radius:10px; color:#76d2ed; background:rgba(57,158,203,.09); font-size:1.25rem; }
+.ops-service h3 { color:#edf5fc; font:650 1.06rem/1.35 "Manrope",sans-serif; }
+.ops-service p { margin-top:12px; color:#9aafc2; font-size:.79rem; line-height:1.8; }
+.ops-keywords { margin-top:18px; padding-top:13px; border-top:1px solid rgba(137,173,201,.15); color:#65bdd8; font:500 .54rem/1.8 "IBM Plex Mono",monospace; letter-spacing:.035em; }
+.ops-platforms { display:grid; grid-template-columns:.8fr 1.2fr; gap:55px; margin-top:90px; padding:35px 0; border-top:1px solid rgba(139,174,202,.2); border-bottom:1px solid rgba(139,174,202,.2); }
+.ops-platform-intro h3,.ops-industries h3,.ops-bottom-cta h3 { margin-top:13px; color:#f0f6fc; font:650 clamp(1.5rem,2.8vw,2.15rem)/1.2 "Manrope",sans-serif; letter-spacing:-.04em; }
+.ops-platform-intro p,.ops-bottom-cta p { margin-top:13px; color:#9aafc2; font-size:.84rem; line-height:1.85; }
+.ops-platform-groups { display:grid; grid-template-columns:1fr 1fr; gap:22px 30px; }
+.ops-platform-groups b { color:#72cde7; font:500 .63rem "IBM Plex Mono",monospace; letter-spacing:.1em; }
+.ops-platform-groups p { margin-top:9px; color:#d1deea; font-size:.82rem; line-height:1.8; }
+.ops-platform-note { grid-column:2; margin-top:-25px; color:#728ba2; font-size:.68rem; line-height:1.6; }
+.ops-industries { display:grid; grid-template-columns:.8fr 1.2fr; gap:55px; align-items:start; padding:65px 0; }
+.ops-industry-list { display:flex; flex-wrap:wrap; gap:10px; }
+.ops-industry-list span { padding:11px 13px; border:1px solid rgba(128,171,201,.23); border-radius:5px; color:#c3d5e5; font:500 .62rem "IBM Plex Mono",monospace; letter-spacing:.04em; }
+.ops-bottom-cta { display:flex; justify-content:space-between; align-items:center; gap:30px; padding:32px; border:1px solid rgba(96,194,226,.3); border-radius:12px; background:linear-gradient(110deg,rgba(31,104,144,.2),rgba(33,52,104,.22)); }
+.ops-bottom-cta > div { max-width:650px; } .ops-bottom-cta .ops-btn { flex-shrink:0; }
+.ops-footnote { margin-top:32px; color:#708aa2; text-align:center; font:500 .59rem "IBM Plex Mono",monospace; letter-spacing:.13em; } .ops-footnote span { color:#63c9e8; padding:0 6px; }
+@media(max-width:1000px) { .ops-services { grid-template-columns:repeat(2,minmax(0,1fr)); } .ops-hero { gap:25px; } .ops-platforms,.ops-industries { gap:30px; } }
+@media(max-width:760px) { .opsbridge-section { padding:82px 0 55px; } .ops-topline { align-items:flex-start; flex-direction:column; gap:8px; font-size:.59rem; } .ops-hero { grid-template-columns:1fr; gap:20px; padding:58px 0 60px; } .ops-hero h2 { font-size:clamp(2.35rem,10vw,3.5rem); } .ops-visual { min-height:360px; } .ops-orbit.orbit-one,.ops-orbit.orbit-two { width:290px; height:160px; } .ops-orbit.orbit-three { width:230px; height:230px; } .ops-core { width:118px; height:118px; } .ops-node { min-width:94px; padding:9px 11px; } .node-erp { left:0; } .node-ai { right:0; } .node-cloud { left:0; bottom:37px; } .node-data { right:0; bottom:37px; } .ops-services { grid-template-columns:1fr; } .ops-service { min-height:0; padding:23px; } .ops-platforms,.ops-industries { grid-template-columns:1fr; gap:25px; margin-top:60px; } .ops-platform-groups { gap:20px; } .ops-platform-note { grid-column:1; margin-top:0; } .ops-bottom-cta { align-items:flex-start; flex-direction:column; padding:24px; } .ops-footnote { font-size:.5rem; } }
+@media(max-width:420px) { .ops-platform-groups { grid-template-columns:1fr; } .ops-actions { flex-direction:column; align-items:stretch; } .ops-btn { width:100%; } }
+@media(prefers-reduced-motion:reduce) { .ops-btn,.ops-service { transition:none; } .ops-btn:hover,.ops-service:hover { transform:none; } }
+
+
+/* Refined typography: confident, editorial and deliberately understated. */
+:root {
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-technical: "IBM Plex Mono", monospace;
+}
+body { font-family: var(--font-body); font-weight: 400; letter-spacing: -.008em; }
+h1, h2, h3, h4, .brand, .display, .section-title,
+.ops-wordmark, .ops-hero h2, .ops-service h3, .ops-platform-intro h3,
+.ops-industries h3, .ops-bottom-cta h3 { font-family: var(--font-heading); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.hero h1 { letter-spacing: -.045em; line-height: 1.06; font-weight: 750; }
+.section-title, .contact-panel h2 { letter-spacing: -.035em; line-height: 1.14; }
+.ops-hero h2 { letter-spacing: -.04em; line-height: 1.08; font-weight: 750; }
+.brand, .ops-wordmark { letter-spacing: -.025em; }
+.mono, .eyebrow, .role-number, .arch-top, .arch-footer, .metric span,
+.project-meta span, .visual-label, .timeline-date, .skill-mark {
+  font-family: var(--font-technical);
+}
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mista-nangabo.vercel.app/#mista-nangabo",
+      "name": "Mista Nangabo",
+      "url": "https://mista-nangabo.vercel.app/",
+      "jobTitle": "Technology and Enterprise Systems Professional",
+      "sameAs": ["https://www.linkedin.com/in/mista-nangabo", "https://github.com/nangabomista"]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://mista-nangabo.vercel.app/#opsbridge-systems",
+      "name": "OpsBridge Systems",
+      "url": "https://mista-nangabo.vercel.app/#opsbridge",
+      "description": "An emerging technology and engineering initiative focused on enterprise systems, ERP, artificial intelligence, software engineering, automation, systems integration and data solutions.",
+      "areaServed": ["Kenya", "Africa", "Worldwide"],
+      "knowsAbout": ["Enterprise Resource Planning", "ERPNext", "Odoo", "Artificial Intelligence", "AI Integration", "Software Engineering", "Business Process Automation", "Systems Integration", "Cloud Infrastructure", "Data Engineering", "Business Intelligence"]
+    }
+  ]
+}
+</script>
+
 </head>
 
 <body>
@@ -811,13 +1048,12 @@ footer .brand { font-size: .95rem; }
 
     <nav aria-label="Main navigation">
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#home" class="active">Mista Nangabo</a></li>
+        <li><a href="#about">Profile</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#techlab">Tech Lab</a></li>
         <li><a href="#insights">Insights</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#opsbridge">OpsBridge</a></li>
+        <li><a href="#journey">Career</a></li>
+        <li><a href="#opsbridge" class="nav-business">OpsBridge Systems ↗</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -839,40 +1075,39 @@ footer .brand { font-size: .95rem; }
       <div class="hero-content reveal">
         <div class="status">
           <span class="status-dot"></span>
-          ENTERPRISE SYSTEMS · ENGINEERING · AUTOMATION
+          TECHNOLOGY · INFORMATION · ENGINEERING · INNOVATION
         </div>
 
-        <p class="eyebrow">Technology with purpose</p>
+        <p class="eyebrow">Professional portfolio · Technology & business systems</p>
 
         <h1 class="display">
-          Enterprise <span class="green">systems.</span><br>
-          Built for <span class="blue">business.</span>
+          Connecting <span class="green">technology.</span><br>
+          Engineering <span class="blue">possibility.</span>
         </h1>
 
         <p class="hero-copy">
-          I'm Nangabo Mista, an Enterprise Systems Engineer working across
-          business systems analysis, ERP development, software engineering,
-          data and automation. I design, develop and integrate technology
-          solutions that make business operations more intelligent,
-          connected and efficient.
+          I work across enterprise technology, information systems, software development,
+          data, business analysis and digital operations. My focus is understanding how
+          organisations work, identifying where technology can make a difference, and
+          engineering practical solutions that improve how people, processes and systems connect.
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore my work ↗</a>
-          <a href="#contact" class="btn btn-outline">Let's connect</a>
+          <a href="#about" class="btn btn-primary">Explore my professional profile ↗</a>
+          <a href="#opsbridge" class="btn btn-outline">Discover OpsBridge Systems ↗</a>
         </div>
 
         <div class="hero-meta">
           <span>⌖ Kenya</span>
-          <span>◈ Enterprise systems</span>
-          <span>⌘ ERP · Data · Automation</span>
+          <span>◈ Enterprise technology</span>
+          <span>⌘ Systems · Software · Data · Innovation</span>
         </div>
       </div>
 
       <div class="architecture reveal" aria-label="Illustration of an enterprise systems architecture">
         <div class="arch-top">
-          <span>FIG. 001 / SYSTEM ARCHITECTURE</span>
-          <span>CONNECTED ECOSYSTEM</span>
+          <span>SOLUTION FRAMEWORK / 01</span>
+          <span>INTEGRATED BUSINESS OPERATIONS</span>
         </div>
 
         <svg class="arch-lines" viewBox="0 0 500 430" preserveAspectRatio="none" aria-hidden="true">
@@ -912,36 +1147,48 @@ footer .brand { font-size: .95rem; }
         </div>
 
         <div class="arch-footer">
-          <span>ENGINEERING / 01</span>
-          <span>DESIGN · BUILD · IMPROVE</span>
+          <span>DELIVERY FRAMEWORK</span>
+          <span>ANALYSE · IMPLEMENT · SUPPORT</span>
         </div>
       </div>
 
     </div>
 
+    <div class="section-heading service-heading reveal" style="margin-top:62px;margin-bottom:24px">
+      <p class="eyebrow">Core services</p>
+      <h2 class="section-title" style="font-size:2rem">Practical solutions for <span class="accent-green">connected operations.</span></h2>
+      <p class="section-description">From the first process review to implementation and support, the focus stays on measurable operational needs.</p>
+    </div>
+
     <div class="roles">
       <article class="role-card reveal">
-        <span class="role-number">01 / ENGINEERING</span>
-        <h3>Solutions Engineer</h3>
+        <span class="role-number">01 / ENTERPRISE APPLICATIONS</span>
+        <h3>ERP & Business Systems</h3>
         <p>
-          Building and extending enterprise applications, integrating
-          services, automating processes and translating technical
-          requirements into reliable working solutions.
+          ERPNext and Frappe implementation, configuration, customisation and support—aligned to the way your teams actually operate.
         </p>
         <div class="role-line"></div>
       </article>
 
       <article class="role-card reveal">
-        <span class="role-number">02 / BUSINESS ANALYSIS</span>
-        <h3>Business Systems Analyst</h3>
+        <span class="role-number">02 / DIGITAL OPERATIONS</span>
+        <h3>Automation & Integration</h3>
         <p>
-          Understanding how organisations operate, analysing workflows,
-          defining system requirements and improving the relationship
-          between people, processes and technology.
+          Connect business applications, automate repetitive processes and use structured data to improve visibility, control and decision-making.
         </p>
         <div class="role-line"></div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- DELIVERY POSITIONING -->
+<section class="trust-strip">
+  <div class="container trust-inner">
+    <span>BUSINESS-LED DELIVERY</span><i></i>
+    <span>ERP & APPLICATIONS</span><i></i>
+    <span>INTEGRATION & AUTOMATION</span><i></i>
+    <span>DATA & OPERATIONAL INSIGHT</span>
   </div>
 </section>
 
@@ -967,21 +1214,17 @@ footer .brand { font-size: .95rem; }
 <section class="section" id="about">
   <div class="container">
     <div class="section-heading reveal">
-      <p class="eyebrow">The person behind the systems</p>
+      <p class="eyebrow">Business-first technology</p>
       <h2 class="section-title">Technology should solve <span class="accent-green">real problems.</span></h2>
       <p class="section-description">
-        My work combines technical implementation with an understanding
-        of the business environment in which technology operates.
+        Effective technology starts with understanding the operation—not simply choosing a tool. Solutions should fit the people, processes and goals they are meant to support.
       </p>
     </div>
 
     <div class="about-grid">
       <div class="about-copy reveal">
         <p>
-          I work across the systems lifecycle: understanding operational
-          challenges, analysing requirements, designing workflows, developing
-          and configuring applications, integrating services, testing changes
-          and supporting systems in production.
+          I work from discovery through implementation and ongoing improvement: understanding operational challenges, mapping requirements, configuring and developing applications, connecting services, validating changes and supporting systems in production.
         </p>
         <p>
           My experience spans <strong>property technology, financial services,
@@ -991,15 +1234,10 @@ footer .brand { font-size: .95rem; }
           reporting.
         </p>
         <p>
-          I believe good engineering is not measured by code alone. It is
-          measured by whether a solution works, whether people can use it,
-          and whether it improves the process it was built to support.
+          The objective is practical: systems that are dependable, usable and maintainable—and that make everyday work clearer, faster and easier to manage.
         </p>
         <p>
-          I am particularly interested in AI integration, enterprise
-          architecture, systems integration, cybersecurity and the design
-          of secure, reliable digital services. I am developing these
-          capabilities through practical projects and continuous learning.
+          My delivery perspective is shaped by experience across property operations, financial services, ERP environments, data management and enterprise IT. Current areas of focus include AI-enabled workflows, enterprise architecture and secure digital services.
         </p>
       </div>
 
@@ -1037,11 +1275,10 @@ footer .brand { font-size: .95rem; }
 <section class="section projects-section" id="projects">
   <div class="container">
     <div class="section-heading reveal">
-      <p class="eyebrow">Selected work / implementation</p>
+      <p class="eyebrow">Solutions / selected implementations</p>
       <h2 class="section-title">Systems built for <span class="accent-green">business impact.</span></h2>
       <p class="section-description">
-        A selection of enterprise systems, integrations, reporting solutions
-        and operational improvements I have worked on.
+        A selection of implementation work spanning customer operations, workflow digitisation, integrations, reporting and enterprise support. These examples reflect work delivered within organisational environments.
       </p>
     </div>
 
@@ -1221,7 +1458,7 @@ footer .brand { font-size: .95rem; }
   <div class="container">
     <div class="section-heading reveal">
       <p class="eyebrow">Experimentation / technical thinking</p>
-      <h2 class="section-title">Welcome to the <span class="accent-blue">Tech Lab.</span></h2>
+      <h2 class="section-title">See the <span class="accent-blue">solutions in action.</span></h2>
       <p class="section-description">
         A small interactive space for exploring system logic, automation,
         APIs and data concepts. These are illustrative demonstrations,
@@ -1324,7 +1561,7 @@ TRANSACTION COMPLETE</pre>
   <div class="container">
     <div class="section-heading reveal">
       <p class="eyebrow">Technical notes / perspectives</p>
-      <h2 class="section-title">Thinking beyond <span class="accent-red">the code.</span></h2>
+      <h2 class="section-title">A practical <span class="accent-red">delivery approach.</span></h2>
       <p class="section-description">
         Topics I explore through implementation, technical research
         and ongoing professional development.
@@ -1370,7 +1607,7 @@ TRANSACTION COMPLETE</pre>
   <div class="container">
     <div class="section-heading reveal">
       <p class="eyebrow">Professional journey</p>
-      <h2 class="section-title">Experience built through <span class="accent-green">execution.</span></h2>
+      <h2 class="section-title">Experience that informs <span class="accent-green">delivery.</span></h2>
       <p class="section-description">
         A progression through systems support, data, development
         and business systems analysis.
@@ -1442,7 +1679,7 @@ TRANSACTION COMPLETE</pre>
 
     <div class="section-heading reveal" style="margin-top:65px;margin-bottom:25px">
       <p class="eyebrow">Education & professional development</p>
-      <h2 class="section-title" style="font-size:2rem">Qualifications & credentials</h2>
+      <h2 class="section-title" style="font-size:2rem">Professional credentials</h2>
     </div>
 
     <div class="credentials">
@@ -1478,7 +1715,7 @@ TRANSACTION COMPLETE</pre>
 
     <div class="section-heading reveal" style="margin-top:55px;margin-bottom:22px">
       <p class="eyebrow">Continuing development</p>
-      <h2 class="section-title" style="font-size:2rem">Current learning</h2>
+      <h2 class="section-title" style="font-size:2rem">Continuing professional development</h2>
     </div>
     <div class="credentials">
       <div class="credential">
@@ -1493,45 +1730,71 @@ TRANSACTION COMPLETE</pre>
   </div>
 </section>
 
-<!-- OPSBRIDGE -->
-<section class="section" id="opsbridge">
-  <div class="container">
-    <div class="section-heading reveal">
-      <p class="eyebrow">Independent initiative / consultancy</p>
-      <h2 class="section-title">Introducing <span class="accent-green">OpsBridge Systems.</span></h2>
-      <p class="section-description">
-        A developing technology consultancy focused on helping businesses
-        connect their operations through practical enterprise systems,
-        automation and data solutions.
-      </p>
+<!-- OPSBRIDGE SYSTEMS: DISTINCT BUSINESS IDENTITY -->
+<section class="opsbridge-section" id="opsbridge" aria-labelledby="opsbridge-title">
+  <div class="ops-grid-glow" aria-hidden="true"></div>
+  <div class="container ops-container">
+    <div class="ops-topline reveal">
+      <span class="ops-kicker"><i></i> INDEPENDENT TECHNOLOGY & ENGINEERING INITIATIVE</span>
+      <span class="ops-location">KENYA · BUILT FOR A CONNECTED WORLD</span>
     </div>
-    <div class="about-grid">
-      <div class="about-copy reveal">
-        <p>
-          OpsBridge Systems is my independent initiative exploring how
-          ERP platforms, business process automation and system integrations
-          can help growing organisations work with greater clarity and control.
-        </p>
-        <p>
-          Its initial focus is ERPNext and Frappe implementation support,
-          workflow configuration, reporting and dashboards, integrations
-          and practical business automation.
-        </p>
-        <p>
-          This initiative is being developed separately from my employment.
-          The work showcased here will be independent, demonstrable and
-          clearly distinguished from professional projects delivered for
-          employers or clients.
-        </p>
-        <a href="#contact" class="btn btn-primary">Discuss a project ↗</a>
+
+    <div class="ops-hero reveal">
+      <div class="ops-hero-copy">
+        <div class="ops-wordmark"><span class="ops-mark">O</span><span>OPSBRIDGE <b>SYSTEMS</b></span></div>
+        <p class="ops-overline">ENTERPRISE TECHNOLOGY / SOFTWARE / INTELLIGENCE</p>
+        <h2 id="opsbridge-title">Engineering intelligent systems.<br><span>Powering what’s next.</span></h2>
+        <p class="ops-lead">We bring business and technology together through modern enterprise platforms, ERP systems, artificial intelligence, software engineering, cloud technologies and intelligent automation.</p>
+        <p class="ops-supporting">From modernising core business operations to engineering connected digital products, our focus is on technology that solves real problems, creates operational clarity and gives organisations room to grow.</p>
+        <div class="ops-actions">
+          <a class="ops-btn ops-btn-primary" href="#ops-services">Explore our capabilities <span>↗</span></a>
+          <a class="ops-btn ops-btn-ghost" href="#contact">Start a conversation</a>
+        </div>
       </div>
-      <div class="capability-list reveal">
-        <div class="capability"><strong>ERPNext & Frappe solutions</strong><span>IMPLEMENT</span></div>
-        <div class="capability"><strong>Business workflow automation</strong><span>STREAMLINE</span></div>
-        <div class="capability"><strong>System and API integrations</strong><span>CONNECT</span></div>
-        <div class="capability"><strong>SQL reporting & dashboards</strong><span>INFORM</span></div>
+      <div class="ops-visual" role="img" aria-label="Abstract visualisation of connected enterprise systems, AI, cloud infrastructure and data engineering">
+        <div class="ops-orbit orbit-one"></div><div class="ops-orbit orbit-two"></div><div class="ops-orbit orbit-three"></div>
+        <div class="ops-core"><span class="core-pulse"></span><strong>OPS</strong><small>CONNECTED<br>INTELLIGENCE</small></div>
+        <div class="ops-node node-erp"><span>01</span><b>ERP</b><small>ENTERPRISE</small></div>
+        <div class="ops-node node-ai"><span>02</span><b>AI</b><small>INTELLIGENCE</small></div>
+        <div class="ops-node node-cloud"><span>03</span><b>CLOUD</b><small>PLATFORMS</small></div>
+        <div class="ops-node node-data"><span>04</span><b>DATA</b><small>INSIGHT</small></div>
+        <div class="ops-visual-caption">SYSTEMS THAT CONNECT. TECHNOLOGY THAT ADVANCES.</div>
       </div>
     </div>
+
+    <div class="ops-divider"><span>ENGINEERING DOMAINS</span><span>01 — 08</span></div>
+    <div class="ops-services" id="ops-services">
+      <article class="ops-service reveal"><span class="ops-service-index">01 / ENTERPRISE PLATFORMS</span><div class="ops-service-icon">▦</div><h3>ERP & Enterprise Systems</h3><p>ERP consulting, implementation, configuration, customisation, migration and support. Build connected operations across finance, sales, procurement, inventory, HR and customer management.</p><div class="ops-keywords">ERP SYSTEMS · ERP SOFTWARE · ERPNext · ODOO · BUSINESS APPLICATIONS</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">02 / INTELLIGENT TECHNOLOGY</span><div class="ops-service-icon">⌘</div><h3>Artificial Intelligence & AI Engineering</h3><p>Bring AI into real business workflows through AI agents, generative AI, large language model integration, knowledge assistants, intelligent document processing and AI-enabled applications.</p><div class="ops-keywords">ARTIFICIAL INTELLIGENCE · AI AGENTS · LLMs · AI INTEGRATION</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">03 / DIGITAL PRODUCTS</span><div class="ops-service-icon">⌁</div><h3>Software & Application Engineering</h3><p>Design and develop custom software, web applications, customer portals, internal business platforms and tailored digital products around specific organisational needs.</p><div class="ops-keywords">SOFTWARE DEVELOPMENT · WEB APPLICATIONS · CUSTOM SOFTWARE</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">04 / PROCESS INTELLIGENCE</span><div class="ops-service-icon">⤳</div><h3>Automation & Workflow Engineering</h3><p>Streamline repetitive tasks, approvals, document generation, notifications and service processes with dependable workflow automation and intelligent orchestration.</p><div class="ops-keywords">BUSINESS AUTOMATION · WORKFLOW AUTOMATION · AI AUTOMATION</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">05 / CONNECTED ECOSYSTEMS</span><div class="ops-service-icon">⌘</div><h3>Systems Integration & API Engineering</h3><p>Connect ERP, CRM, payment, communication and third-party applications using APIs, webhooks and integration patterns that help systems exchange information reliably.</p><div class="ops-keywords">API DEVELOPMENT · REST APIs · SYSTEMS INTEGRATION</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">06 / DIGITAL FOUNDATIONS</span><div class="ops-service-icon">◉</div><h3>Cloud, Infrastructure & DevOps</h3><p>Support modern application environments through infrastructure design, Linux administration, cloud platforms, container technologies, deployment practices and operational reliability.</p><div class="ops-keywords">CLOUD COMPUTING · DEVOPS · LINUX · CONTAINERS</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">07 / DATA & DECISION SYSTEMS</span><div class="ops-service-icon">▥</div><h3>Data Engineering & Business Intelligence</h3><p>Turn operational data into useful intelligence with database solutions, SQL reporting, data pipelines, analytics, management dashboards and decision-support systems.</p><div class="ops-keywords">DATA ANALYTICS · BUSINESS INTELLIGENCE · SQL · DATA ENGINEERING</div></article>
+      <article class="ops-service reveal"><span class="ops-service-index">08 / TRUST & RESILIENCE</span><div class="ops-service-icon">⬡</div><h3>Cybersecurity & Technology Operations</h3><p>Strengthen technology environments through security-conscious system administration, access management, application support, maintenance, monitoring and IT service practices.</p><div class="ops-keywords">CYBERSECURITY · SYSTEMS SUPPORT · IT OPERATIONS</div></article>
+    </div>
+
+    <div class="ops-platforms reveal">
+      <div class="ops-platform-intro"><span class="ops-service-index">ENGINEERING ECOSYSTEM</span><h3>Built around proven technology ecosystems.</h3><p>We continuously explore and work with modern platforms, open technologies and enterprise tools. Platform selection is guided by the problem, architecture, security, maintainability and the client’s operating context.</p></div>
+      <div class="ops-platform-groups">
+        <div><b>ERP & ENTERPRISE</b><p>ERPNext · Frappe · Odoo · SAP · Oracle · Microsoft Dynamics 365</p></div>
+        <div><b>AI & INTELLIGENCE</b><p>OpenAI · Anthropic Claude · Google Gemini · LangChain · LlamaIndex</p></div>
+        <div><b>CLOUD & PLATFORM</b><p>AWS · Microsoft Azure · Google Cloud · Docker · Kubernetes · OpenShift</p></div>
+        <div><b>SOFTWARE & DATA</b><p>Python · JavaScript · React · FastAPI · PostgreSQL · SQL · Power BI</p></div>
+      </div>
+      <p class="ops-platform-note">Technology names identify relevant ecosystems and areas of focus; they do not imply vendor certification, accreditation or formal partnership.</p>
+    </div>
+
+    <div class="ops-industries reveal">
+      <div><span class="ops-service-index">WHERE WE CREATE VALUE</span><h3>Technology shaped around the way industries work.</h3></div>
+      <div class="ops-industry-list"><span>SMEs & GROWING BUSINESSES</span><span>REAL ESTATE & PROPERTY</span><span>PROFESSIONAL SERVICES</span><span>FINANCE & OPERATIONS</span><span>STARTUPS & DIGITAL PRODUCTS</span></div>
+    </div>
+
+    <div class="ops-bottom-cta reveal">
+      <div><span class="ops-service-index">HAVE A SYSTEM TO BUILD, CONNECT OR IMPROVE?</span><h3>Let’s engineer a better way forward.</h3><p>Tell us what your organisation is trying to achieve. We can explore the process, the technology and a practical path to implementation.</p></div>
+      <a class="ops-btn ops-btn-primary" href="mailto:nangabointerjit@gmail.com?subject=OpsBridge%20Systems%20-%20Business%20Enquiry">Discuss a business requirement <span>↗</span></a>
+    </div>
+    <div class="ops-footnote">OPSBRIDGE SYSTEMS <span>·</span> ENTERPRISE TECHNOLOGY. ENGINEERED FOR PROGRESS.</div>
   </div>
 </section>
 
@@ -1540,15 +1803,11 @@ TRANSACTION COMPLETE</pre>
   <div class="container">
     <div class="contact-panel reveal">
       <div>
-        <p class="eyebrow">Start a conversation</p>
-        <h2>Have a system to build or a problem to <span class="accent-green">solve?</span></h2>
-        <p>
-          I welcome conversations around enterprise systems, software
-          development, business process automation, technical collaboration
-          and opportunities to build better digital solutions.
-        </p>
+        <p class="eyebrow">Connect with Mista Nangabo · Engage OpsBridge Systems</p>
+        <h2>Ideas, opportunities and technology challenges start <span class="accent-green">here.</span></h2>
+        <p>For professional opportunities, technical collaboration or business enquiries involving ERP systems, AI integration, software engineering, automation and digital transformation, get in touch.</p>
         <a class="btn btn-primary" style="margin-top:25px" href="mailto:nangabointerjit@gmail.com">
-          Get in touch ↗
+          Discuss a project ↗
         </a>
       </div>
 
@@ -1579,8 +1838,8 @@ TRANSACTION COMPLETE</pre>
 <footer>
   <div class="container footer-inner">
     <a href="#home" class="brand">MISTA<span>.</span></a>
-    <p>Enterprise Systems Engineer · Solutions Engineer</p>
-    <p>© <span id="year"></span> Mista Nangabo. Built with purpose.</p>
+    <p>Mista Nangabo · OpsBridge Systems</p>
+    <p>© <span id="year"></span> Independent professional & technology initiative.</p>
   </div>
 </footer>
 
@@ -1613,7 +1872,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 -------------------------------------------------- */
 
 const themeToggle = document.getElementById("themeToggle");
-const savedTheme = localStorage.getItem("mista-theme");
+const savedTheme = localStorage.getItem("mista-theme") || "light";
 
 if (savedTheme) {
   document.documentElement.setAttribute("data-theme", savedTheme);
